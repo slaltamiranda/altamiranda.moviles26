@@ -2,33 +2,35 @@ import { StyleSheet } from "react-native";
 
 export const styles = StyleSheet.create({
     fondo: { // Fondo de la aplicación
-        backgroundColor: "#FF745C",
+        backgroundColor: "#D2E5E2",
+        height: "100%",
         justifyContent: "center",
         alignItems: "center",
-        height: "100%",
     },
 
-    container: { // Contenedor principal
-        backgroundColor: "#FF4D2E",
+    contenedor: { // Contenedor principal
+        backgroundColor: "#4C857C",
         display: "flex",
         alignItems: "center",
         justifyContent: "center",
         padding: 10,
+        borderColor: "#2C5E54",
+        borderWidth: 2,
         borderRadius: 10,
     },
 
-    title: { // Estilo para el título
-        color: "#FFFFFF",
+    titulo: { // Estilo para el título
+        color: "#09100F",
         fontSize: 20
     },
 
-    text: { // Estilo para el texto
-        color: "#FFFFFF",
+    texto: { // Estilo para el texto
+        color: "#09100F",
         fontSize: 18,
     },
 
     link: { // Estilo para el enlace
-        color: "#FFFFFF",
+        color: "#09100F",
         fontSize: 18,
         marginTop: 10,
     },
@@ -36,4 +38,6 @@ export const styles = StyleSheet.create({
     negrita: { // Estilo para el texto en negrita
         fontWeight: "bold",
     },
+
+    
 });

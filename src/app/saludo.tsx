@@ -5,10 +5,10 @@ import { styles } from './styles';
 export default function Saludo() {
   return (
     <View style={styles.fondo}>
-      <View style={styles.container}>
+      <View style={styles.contenedor}>
 
-        <Text style={styles.title}>¡Hola! Bienvenido a la pantalla de saludo.</Text>
-        <Link href="/" style={styles.text}>
+        <Text style={styles.titulo}>Hola, desde otra pestaña</Text>
+        <Link href="/" style={styles.texto}>
           Volver al <span style={styles.negrita}>Inicio</span>
         </Link>
 
