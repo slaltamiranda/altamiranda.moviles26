@@ -4,13 +4,13 @@ import { globalStyles } from './styles';
 
 export default function Saludo() {
   return (
-    <View style={globalStyles.fondo}>
-      <View style={globalStyles.contenedor}>
+    <View style={[globalStyles.fondo, globalStyles.centrar]}>
+      <View style={[globalStyles.contenedor, globalStyles.centrar]}>
 
         <Text style={globalStyles.titulo}>Hola, desde otra pestaña</Text>
         <View style={globalStyles.cajaEnlace}>
-          <Link href="/saludo" style={globalStyles.texto}>
-            Ir a <span style={globalStyles.negrita}>Saludo</span>
+          <Link href="/" style={globalStyles.texto}>
+            Volver a <span style={globalStyles.negrita}>Inicio</span>
           </Link>
         </View>
 

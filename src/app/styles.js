@@ -44,6 +44,8 @@ export const globalStyles = StyleSheet.create({
         backgroundColor: "#D2E5E2",
         borderRadius: 8,
         marginTop: 5,
+        marginRight: 5,
+        marginLeft: 5,
         padding: 5,
     },
 

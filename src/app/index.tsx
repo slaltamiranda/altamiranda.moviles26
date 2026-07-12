@@ -12,24 +12,31 @@ export default function Index() {
 
           {/* Links */}
         
-        <View style={globalStyles.cajaEnlace}>
-          <Link href="/saludo" style={globalStyles.texto}>
-            Ir a <span style={globalStyles.negrita}>Saludo</span>
-          </Link>
-        </View>
-        
-        <View style={globalStyles.cajaEnlace}>
-          <Link href="/perfil" style={globalStyles.texto}>
-            Ir a <span style={globalStyles.negrita}>Perfil</span>
-          </Link>
+        <View style={{flexDirection: 'row'}}>
+          <View style={globalStyles.cajaEnlace}>
+            <Link href="/saludo" style={globalStyles.texto}>
+              Ir a <span style={globalStyles.negrita}>Saludo</span>
+            </Link>
+          </View>
+          
+          <View style={globalStyles.cajaEnlace}>
+            <Link href="/perfil" style={globalStyles.texto}>
+              Ir a <span style={globalStyles.negrita}>Perfil</span>
+            </Link>
+          </View>
+
+          <View style={globalStyles.cajaEnlace}>
+            <Link href="/cajas" style={globalStyles.texto}>
+              Ir a <span style={globalStyles.negrita}>Cajas</span>
+            </Link>
+          </View>
+          <View style={globalStyles.cajaEnlace}>
+            <Link href="/formulario" style={globalStyles.texto}>
+              Ir a <span style={globalStyles.negrita}>Formulario</span>
+            </Link>
+          </View>
         </View>
 
-        <View style={globalStyles.cajaEnlace}>
-          <Link href="/cajas" style={globalStyles.texto}>
-            Ir a <span style={globalStyles.negrita}>Cajas</span>
-          </Link>
-        </View>
-        
           {/* Tarjetas */}
         <Card 
           imagen="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXAW5cWryiYuiNQfLs8ceLFZwCkfpS3lq6ZLBnzSuXlfuns938L9OzJ2HR&s=10"

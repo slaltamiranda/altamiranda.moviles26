@@ -16,6 +16,14 @@ export default function Layout() {
         options={{ title: 'Saludo' }} 
       />
       <Tabs.Screen 
+        name="cajas" 
+        options={{ title: 'Cajas' }} 
+      />
+      <Tabs.Screen 
+        name="formulario" 
+        options={{ title: 'Formulario' }} 
+      />
+      <Tabs.Screen 
         name="styles"
         options={{ 
           href: null
