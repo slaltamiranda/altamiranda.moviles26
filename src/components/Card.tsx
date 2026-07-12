@@ -37,12 +37,12 @@ const styles = StyleSheet.create({
     margin: 10,
     borderWidth: 1,
     borderColor: '#cccccc',
-    minWidth: 400,
+    minWidth: 300,
   },
 
   imagenTarjeta: {
     width: '100%',
-    height: 200,
+    height: 150,
     backgroundColor: '#FFFFFF',
   },
 

@@ -1,24 +1,24 @@
 import { StyleSheet, Text, View } from 'react-native';
 import { Link } from 'expo-router';
-import { styles } from './styles';
+import { globalStyles } from './styles';
 
 export default function Perfil() {
   return (
-    <View style={styles.fondo}>
-      <View style={styles.contenedor}>
+    <View style={globalStyles.fondo}>
+      <View style={globalStyles.contenedor}>
 
-        <Text style={styles.titulo}><span style={styles.negrita}>Nombre:</span></Text>
-        <Text style={styles.texto}>Santiago Altamiranda</Text>
+        <Text style={globalStyles.titulo}><span style={globalStyles.negrita}>Nombre:</span></Text>
+        <Text style={globalStyles.texto}>Santiago Altamiranda</Text>
 
-        <Text style={styles.titulo}><span style={styles.negrita}>Edad:</span></Text>
-        <Text style={styles.texto}>18</Text>
+        <Text style={globalStyles.titulo}><span style={globalStyles.negrita}>Edad:</span></Text>
+        <Text style={globalStyles.texto}>18</Text>
 
-        <Text style={styles.titulo}><span style={styles.negrita}>Curso:</span></Text>
-        <Text style={styles.texto}>7mo 1ra Programacion</Text>
+        <Text style={globalStyles.titulo}><span style={globalStyles.negrita}>Curso:</span></Text>
+        <Text style={globalStyles.texto}>7mo 1ra Programacion</Text>
 
         {/* Link para volver a la pantalla de inicio */}
-        <Link href="/" style={styles.link}>
-          Volver al <span style={styles.negrita}>Inicio</span>
+        <Link href="/" style={globalStyles.link}>
+          Volver al <span style={globalStyles.negrita}>Inicio</span>
         </Link>
 
       </View>

@@ -1,22 +1,34 @@
-import { Text, View } from 'react-native';
+import { Text, View, StyleSheet } from 'react-native';
 import { Link } from 'expo-router';
-import { styles } from './styles';
+import { globalStyles } from './styles';
 import Card from '../components/Card';
 
 export default function Index() {
   return (
-    <View style={styles.fondo}>
-      <View style={styles.contenedor}>
+    <View style={globalStyles.fondo}>
+      <View style={globalStyles.contenedor}>
 
-        <Text style={styles.titulo}>Hola, esta es la pagina principal</Text>
+        <Text style={globalStyles.titulo}>Hola, esta es la pagina principal</Text>
 
           {/* Links */}
-        <Link href="/saludo" style={styles.texto}> 
-          Ir a <span style={styles.negrita}>Saludo</span>
-        </Link>
-        <Link href="/" style={styles.texto}>
-          Ir a <span style={styles.negrita}>Perfil</span>
-        </Link>
+        
+        <View style={styles.caja}>
+          <Link href="/saludo" style={globalStyles.texto}>
+            Ir a <span style={globalStyles.negrita}>Saludo</span>
+          </Link>
+        </View>
+        
+        <View style={styles.caja}>
+          <Link href="/perfil" style={globalStyles.texto}>
+            Ir a <span style={globalStyles.negrita}>Perfil</span>
+          </Link>
+        </View>
+
+        <View style={styles.caja}>
+          <Link href="/cajas" style={globalStyles.texto}>
+            Ir a <span style={globalStyles.negrita}>Cajas</span>
+          </Link>
+        </View>
         
           {/* Tarjetas */}
         <Card 
@@ -35,3 +47,16 @@ export default function Index() {
       
   );
 }
+
+const styles = StyleSheet.create({
+  caja: {
+    display: 'flex',
+    flexDirection: 'row',
+    justifyContent: 'center',
+    alignItems: 'center',
+    backgroundColor: "#D2E5E2",
+    borderRadius: 8,
+    marginTop: 5,
+    padding: 5,
+  }
+})

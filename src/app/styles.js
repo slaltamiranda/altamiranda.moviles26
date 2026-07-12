@@ -1,6 +1,6 @@
 import { StyleSheet } from "react-native";
 
-export const styles = StyleSheet.create({
+export const globalStyles = StyleSheet.create({
     fondo: { // Fondo de la aplicación
         backgroundColor: "#D2E5E2",
         height: "100%",
@@ -37,7 +37,5 @@ export const styles = StyleSheet.create({
 
     negrita: { // Estilo para el texto en negrita
         fontWeight: "bold",
-    },
-
-    
+    }
 });
