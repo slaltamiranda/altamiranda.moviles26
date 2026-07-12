@@ -8,9 +8,11 @@ export default function Saludo() {
       <View style={globalStyles.contenedor}>
 
         <Text style={globalStyles.titulo}>Hola, desde otra pestaña</Text>
-        <Link href="/" style={globalStyles.texto}>
-          Volver al <span style={globalStyles.negrita}>Inicio</span>
-        </Link>
+        <View style={globalStyles.cajaEnlace}>
+          <Link href="/saludo" style={globalStyles.texto}>
+            Ir a <span style={globalStyles.negrita}>Saludo</span>
+          </Link>
+        </View>
 
       </View>
     </View>

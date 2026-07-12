@@ -6,9 +6,9 @@ export default function Cajas() {
   const [color, setColor] = useState(false);
 
   return (
-    <View style={globalStyles.fondo}>
+    <View style={[globalStyles.fondo, globalStyles.centrar]}>
 
-      <View style={globalStyles.contenedor}>
+      <View style={[globalStyles.contenedor, {flexDirection: 'row'}]}>
 
         <View style={[styles.caja, { backgroundColor: 'red' }]}/>
         <View style={[styles.caja, color ? styles.cajaTrue : styles.cajaFalse]}>
@@ -30,8 +30,7 @@ export default function Cajas() {
 
 const styles = StyleSheet.create({
     caja: {
-        display: 'flex',
-        flexDirection: 'row',
+        display: "flex",
         justifyContent: 'center',
         alignItems: 'center',
         width: 160,

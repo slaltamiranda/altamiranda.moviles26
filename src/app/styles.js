@@ -4,15 +4,16 @@ export const globalStyles = StyleSheet.create({
     fondo: { // Fondo de la aplicación
         backgroundColor: "#D2E5E2",
         height: "100%",
-        justifyContent: "center",
+    },
+
+    centrar: { // Centrar elementos
+        display: "flex",
         alignItems: "center",
+        justifyContent: "center",
     },
 
     contenedor: { // Contenedor principal
         backgroundColor: "#4C857C",
-        display: "flex",
-        alignItems: "center",
-        justifyContent: "center",
         padding: 10,
         borderColor: "#2C5E54",
         borderWidth: 2,
@@ -33,6 +34,17 @@ export const globalStyles = StyleSheet.create({
         color: "#09100F",
         fontSize: 18,
         marginTop: 10,
+    },
+
+    cajaEnlace: { // Estilo para la caja que contiene el enlace
+        display: 'flex',
+        flexDirection: 'row',
+        justifyContent: 'center',
+        alignItems: 'center',
+        backgroundColor: "#D2E5E2",
+        borderRadius: 8,
+        marginTop: 5,
+        padding: 5,
     },
 
     negrita: { // Estilo para el texto en negrita

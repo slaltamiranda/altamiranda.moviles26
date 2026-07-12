@@ -5,26 +5,26 @@ import Card from '../components/Card';
 
 export default function Index() {
   return (
-    <View style={globalStyles.fondo}>
-      <View style={globalStyles.contenedor}>
+    <View style={[globalStyles.fondo, globalStyles.centrar]}>
+      <View style={[globalStyles.contenedor, globalStyles.centrar]}>
 
         <Text style={globalStyles.titulo}>Hola, esta es la pagina principal</Text>
 
           {/* Links */}
         
-        <View style={styles.caja}>
+        <View style={globalStyles.cajaEnlace}>
           <Link href="/saludo" style={globalStyles.texto}>
             Ir a <span style={globalStyles.negrita}>Saludo</span>
           </Link>
         </View>
         
-        <View style={styles.caja}>
+        <View style={globalStyles.cajaEnlace}>
           <Link href="/perfil" style={globalStyles.texto}>
             Ir a <span style={globalStyles.negrita}>Perfil</span>
           </Link>
         </View>
 
-        <View style={styles.caja}>
+        <View style={globalStyles.cajaEnlace}>
           <Link href="/cajas" style={globalStyles.texto}>
             Ir a <span style={globalStyles.negrita}>Cajas</span>
           </Link>
@@ -47,16 +47,3 @@ export default function Index() {
       
   );
 }
-
-const styles = StyleSheet.create({
-  caja: {
-    display: 'flex',
-    flexDirection: 'row',
-    justifyContent: 'center',
-    alignItems: 'center',
-    backgroundColor: "#D2E5E2",
-    borderRadius: 8,
-    marginTop: 5,
-    padding: 5,
-  }
-})
